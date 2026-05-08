@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Mother's Day ❤️</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- AOS (Animate on Scroll) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <!-- GLightbox -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css"/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       LOADING SCREEN
+  ═══════════════════════════════════════ -->
+  <div id="loading-screen">
+    <div class="loader-heart">
+      <div class="heart-pulse">❤️</div>
+      <p class="loader-text">Preparing something special…</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       SCROLL PROGRESS BAR
+  ═══════════════════════════════════════ -->
+  <div id="scroll-progress"></div>
+
+  <!-- ═══════════════════════════════════════
+       STICKY NAVBAR
+  ═══════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-brand">Mom ❤️</div>
+    <div class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#messages" class="nav-link">Messages</a></li>
+      <li><a href="#letter" class="nav-link">Letter</a></li>
+      <li><a href="#timeline" class="nav-link">Memories</a></li>
+      <li><a href="#reasons" class="nav-link">Why We Love You</a></li>
+      <li><a href="#music" class="nav-link">Music</a></li>
+      <li><a href="#finale" class="nav-link">Finale</a></li>
+    </ul>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <canvas id="heart-canvas"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-badge">Happy Mother's Day</div>
+      <h1 class="hero-title">
+        <!-- 🌸 CUSTOMIZE: Replace "Mom" with your mother's name -->
+        To the most wonderful <br/><span class="hero-name" id="typed-name"></span>
+      </h1>
+      <p class="hero-subtitle">
+        <!-- 🌸 CUSTOMIZE: Replace with your heartfelt subtitle -->
+        Every day you've given us the greatest gift — your love, your wisdom, and your beautiful heart.
+      </p>
+      <a href="#gallery" class="btn-primary scroll-to">
+        <span>Begin the Surprise</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-scroll-hint">Scroll down ↓</div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PHOTO GALLERY SECTION
+  ═══════════════════════════════════════ -->
+  <section id="gallery" class="section">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Cherished Moments</span>
+      <h2 class="section-title">Our Beautiful Journey Together</h2>
+      <p class="section-subtitle">Every picture holds a thousand memories</p>
+    </div>
+
+    <div class="gallery-grid" data-aos="fade-up" data-aos-delay="100">
+
+      <!-- 🌸 CUSTOMIZE: Replace href & src with your actual photo paths -->
+      <!-- Format: href="assets/images/photo1.jpg" data-description="Caption here" -->
+
+      <a href="assets/images/photo1.jpg" class="gallery-item glightbox" data-gallery="family" data-description="Mom, you light up every room ❤️">
+        <div class="gallery-placeholder" style="--ph-color: #f7c5d5;">
+          <span>📷</span>
+          <p>Add Photo 1</p>
+          <small>assets/images/photo1.jpg</small>
+        </div>
+        <div class="gallery-overlay"><span>View</span></div>
+      </a>
+
+      <a href="assets/images/photo2.jpg" class="gallery-item glightbox gallery-tall" data-gallery="family" data-description="The best memories are made with you 🌸">
+        <div class="gallery-placeholder" style="--ph-color: #e8c5f7;">
+          <span>📷</span>
+          <p>Add Photo 2</p>
+          <small>assets/images/photo2.jpg</small>
+        </div>
+        <div class="gallery-overlay"><span>View</span></div>
+      </a>
+
+      <a href="assets/images/photo3.jpg" class="gallery-item glightbox" data-gallery="family" data-description="Thank you for always being there 💛">
+        <div class="gallery-placeholder" style="--ph-color: #f7e6c5;">
+          <span>📷</span>
+          <p>Add Photo 3</p>
+          <small>assets/images/photo3.jpg</small>
+        </div>
+        <div class="gallery-overlay"><span>View</span></div>
+      </a>
+
+      <a href="assets/images/photo4.jpg" class="gallery-item glightbox gallery-wide" data-gallery="family" data-description="Together is our favorite place to be 🏡">
+        <div class="gallery-placeholder" style="--ph-color: #c5f7e8;">
+          <span>📷</span>
+          <p>Add Photo 4</p>
+          <small>assets/images/photo4.jpg</small>
+        </div>
+        <div class="gallery-overlay"><span>View</span></div>
+      </a>
+
+      <a href="assets/images/photo5.jpg" class="gallery-item glightbox" data-gallery="family" data-description="Your smile is our sunshine ☀️">
+        <div class="gallery-placeholder" style="--ph-color: #f7c5c5;">
+          <span>📷</span>
+          <p>Add Photo 5</p>
+          <small>assets/images/photo5.jpg</small>
+        </div>
+        <div class="gallery-overlay"><span>View</span></div>
+      </a>
+
+      <a href="assets/images/photo6.jpg" class="gallery-item glightbox gallery-tall" data-gallery="family" data-description="Forever grateful for you 🙏">
+        <div class="gallery-placeholder" style="--ph-color: #c5d5f7;">
+          <span>📷</span>
+          <p>Add Photo 6</p>
+          <small>assets/images/photo6.jpg</small>
+        </div>
+        <div class="gallery-overlay"><span>View</span></div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FAMILY MESSAGES SECTION
+  ═══════════════════════════════════════ -->
+  <section id="messages" class="section section-alt">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">From the Heart</span>
+      <h2 class="section-title">Words From Those Who Love You Most</h2>
+    </div>
+
+    <div class="messages-carousel" data-aos="fade-up" data-aos-delay="100">
+      <div class="messages-track" id="messages-track">
+
+        <!-- 🌸 CUSTOMIZE: Add/edit family messages below -->
+
+        <div class="message-card">
+          <div class="message-avatar">
+            <!-- Replace with: <img src="assets/images/avatar1.jpg" alt="Name"> -->
+            <div class="avatar-placeholder">👩</div>
+          </div>
+          <div class="message-body">
+            <div class="quote-mark">"</div>
+            <!-- 🌸 CUSTOMIZE: Replace with family member's message -->
+            <p class="message-text">Mom, you are the reason our family is so strong and full of love. Every sacrifice you've made, every late night, every hug — we see it all and we are so grateful. You are our superhero.</p>
+            <div class="message-author">
+              <strong>— [Family Member Name]</strong>
+              <span>[Relation, e.g. "Your Daughter"]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="message-card">
+          <div class="message-avatar">
+            <div class="avatar-placeholder">👨</div>
+          </div>
+          <div class="message-body">
+            <div class="quote-mark">"</div>
+            <!-- 🌸 CUSTOMIZE: Replace with family member's message -->
+            <p class="message-text">There is no one I admire more than you, Mom. The way you love without conditions, the way you give without expecting anything in return — you've taught me what it truly means to be a great person.</p>
+            <div class="message-author">
+              <strong>— [Family Member Name]</strong>
+              <span>[Relation, e.g. "Your Son"]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="message-card">
+          <div class="message-avatar">
+            <div class="avatar-placeholder">👧</div>
+          </div>
+          <div class="message-body">
+            <div class="quote-mark">"</div>
+            <!-- 🌸 CUSTOMIZE: Replace with family member's message -->
+            <p class="message-text">Grandma, your stories, your cooking, your laugh — these are the things that make our family feel like home. We love you more than you'll ever know. Happy Mother's Day!</p>
+            <div class="message-author">
+              <strong>— [Family Member Name]</strong>
+              <span>[Relation, e.g. "Your Grandchild"]</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="message-card">
+          <div class="message-avatar">
+            <div class="avatar-placeholder">👨‍👩‍👧‍👦</div>
+          </div>
+          <div class="message-body">
+            <div class="quote-mark">"</div>
+            <!-- 🌸 CUSTOMIZE: Replace with family member's message -->
+            <p class="message-text">You are the glue that holds this entire family together. Your strength, your patience, and your endless love inspire all of us every single day. We are so blessed to call you ours.</p>
+            <div class="message-author">
+              <strong>— The Whole Family</strong>
+              <span>With all our love ❤️</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="prev-msg" aria-label="Previous">←</button>
+        <div class="carousel-dots" id="carousel-dots"></div>
+        <button class="carousel-btn" id="next-msg" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SPECIAL LETTER SECTION
+  ═══════════════════════════════════════ -->
+  <section id="letter" class="section">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">A Special Delivery</span>
+      <h2 class="section-title">A Letter From Our Hearts</h2>
+    </div>
+
+    <div class="envelope-container" data-aos="zoom-in" data-aos-delay="100">
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+          <div class="envelope-seal">❤️</div>
+          <p class="envelope-hint">Click to open</p>
+        </div>
+      </div>
+
+      <div class="letter-paper" id="letter-paper">
+        <div class="letter-content">
+          <div class="letter-heading">
+            <!-- 🌸 CUSTOMIZE: Replace "Dearest Mom" with your mother's name -->
+            <span class="letter-date">Mother's Day, 2025</span>
+            <h3>Dearest Mom,</h3>
+          </div>
+
+          <!-- 🌸 CUSTOMIZE: Replace with your heartfelt letter -->
+          <p>Where does one even begin when trying to put into words what you mean to us? You are the morning light that fills our days with warmth, the gentle voice that has guided us through every storm, and the endless source of love that has shaped who we are.</p>
+
+          <p>From the very first breath we took, you were there — steadfast, strong, and beautifully loving. Every scraped knee you kissed, every fear you calmed, every dream you encouraged — none of it has been forgotten. We carry your love with us everywhere we go.</p>
+
+          <p>You have given us so much more than a home. You've given us a foundation of values, a heart full of courage, and the knowledge that no matter what happens in this world, we are never truly alone. Because you exist, and you love us.</p>
+
+          <p>Today, we want you to know — truly know — that every late night, every sacrifice, every worry, every prayer you offered on our behalf has made the most profound difference. You are our greatest blessing.</p>
+
+          <p>We love you beyond every star in the sky, beyond every grain of sand, beyond every word that exists in any language. You are irreplaceable, extraordinary, and endlessly adored.</p>
+
+          <div class="letter-closing">
+            <p>With all the love our hearts can hold,</p>
+            <!-- 🌸 CUSTOMIZE: Replace with family signatures -->
+            <div class="letter-signatures">
+              <span>[Name 1]</span>
+              <span>[Name 2]</span>
+              <span>[Name 3]</span>
+              <span>& the whole family ❤️</span>
+            </div>
+          </div>
+        </div>
+        <button class="btn-close-letter" id="close-letter">Close Letter ✕</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       MEMORY TIMELINE
+  ═══════════════════════════════════════ -->
+  <section id="timeline" class="section section-alt">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Our Story</span>
+      <h2 class="section-title">A Timeline of Beautiful Memories</h2>
+    </div>
+
+    <div class="timeline">
+
+      <!-- 🌸 CUSTOMIZE: Replace year, title, and description for each event -->
+
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-dot">🌸</div>
+        <div class="timeline-card">
+          <span class="timeline-year">1985</span> <!-- 🌸 Replace year -->
+          <h3 class="timeline-title">The Day You Became a Mother</h3>
+          <p class="timeline-desc">The world changed the moment you held your first child. A love was born that day that would never fade — fierce, unconditional, and beautiful beyond measure.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-right" data-aos="fade-left">
+        <div class="timeline-dot">🏡</div>
+        <div class="timeline-card">
+          <span class="timeline-year">1992</span> <!-- 🌸 Replace year -->
+          <h3 class="timeline-title">Building Our Family Home</h3>
+          <p class="timeline-desc">You turned every house into a home. With your touch, every room became a sanctuary of warmth, laughter, and belonging. We always knew where home was — wherever you were.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-dot">🎓</div>
+        <div class="timeline-card">
+          <span class="timeline-year">2001</span> <!-- 🌸 Replace year -->
+          <h3 class="timeline-title">Watching Us Grow</h3>
+          <p class="timeline-desc">You cheered louder than anyone, cried tears of joy, and beamed with pride. Every milestone we achieved was powered by your belief in us. Thank you for never giving up.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-right" data-aos="fade-left">
+        <div class="timeline-dot">💔</div>
+        <div class="timeline-card">
+          <span class="timeline-year">2008</span> <!-- 🌸 Replace year -->
+          <h3 class="timeline-title">Through Every Storm</h3>
+          <p class="timeline-desc">When life got hard, you didn't crumble — you became our anchor. Your strength during difficult times showed us that love is not just a feeling; it's a choice, and you chose us every single day.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-dot">🥂</div>
+        <div class="timeline-card">
+          <span class="timeline-year">2015</span> <!-- 🌸 Replace year -->
+          <h3 class="timeline-title">Family Celebrations</h3>
+          <p class="timeline-desc">The table you set, the meals you prepared with love, the traditions you created — these are the threads that weave our family together. Every gathering feels like a gift because you're at the center of it.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item timeline-right" data-aos="fade-left">
+        <div class="timeline-dot">⭐</div>
+        <div class="timeline-card">
+          <span class="timeline-year">Today</span>
+          <h3 class="timeline-title">This Very Moment</h3>
+          <p class="timeline-desc">Here we are, celebrating the most wonderful woman we know. Your story isn't finished — it continues to inspire us every single day. We love you more than yesterday and less than tomorrow.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       REASONS WE LOVE YOU
+  ═══════════════════════════════════════ -->
+  <section id="reasons" class="section">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Counting the Ways</span>
+      <h2 class="section-title">Reasons We Love You</h2>
+      <p class="section-subtitle">Just a few of the countless reasons…</p>
+    </div>
+
+    <div class="reasons-grid">
+
+      <!-- 🌸 CUSTOMIZE: Replace with your own reasons -->
+
+      <div class="reason-card" data-aos="zoom-in" data-aos-delay="0">
+        <div class="reason-number">01</div>
+        <div class="reason-icon">🤗</div>
+        <h3>Your Hugs</h3>
+        <p>No medicine works as well as one of your hugs. They make everything feel safe and okay again.</p>
+      </div>
+
+      <div class="reason-card" data-aos="zoom-in" data-aos-delay="80">
+        <div class="reason-number">02</div>
+        <div class="reason-icon">🍳</div>
+        <h3>Your Cooking</h3>
+        <p>Every meal you make is seasoned with love. No restaurant in the world compares to your kitchen.</p>
+      </div>
+
+      <div class="reason-card" data-aos="zoom-in" data-aos-delay="160">
+        <div class="reason-number">03</div>
+        <div class="reason-icon">💡</div>
+        <h3>Your Wisdom</h3>
+        <p>You always know the right words to say. Your advice has guided us through every chapter of life.</p>
+      </div>
+
+      <div class="reason-card" data-aos="zoom-in" data-aos-delay="240">
+        <div class="reason-number">04</div>
+        <div class="reason-icon">😂</div>
+        <h3>Your Laugh</h3>
+        <p>Your laugh is the most beautiful sound. It fills a room with joy and makes the world feel lighter.</p>
+      </div>
+
+      <div class="reason-card" data-aos="zoom-in" data-aos-delay="320">
+        <div class="reason-number">05</div>
+        <div class="reason-icon">🙏</div>
+        <h3>Your Sacrifice</h3>
+        <p>You gave up so much so we could have more. Every sacrifice you made was an act of pure love.</p>
+      </div>
+
+      <div class="reason-card" data-aos="zoom-in" data-aos-delay="400">
+        <div class="reason-number">06</div>
+        <div class="reason-icon">💪</div>
+        <h3>Your Strength</h3>
+        <p>In the hardest moments, you stood firm. Your resilience has inspired every one of us to be stronger.</p>
+      </div>
+
+      <div class="reason-card" data-aos="zoom-in" data-aos-delay="480">
+        <div class="reason-number">07</div>
+        <div class="reason-icon">🌺</div>
+        <h3>Your Kindness</h3>
+        <p>The way you treat others — with so much grace and genuine care — makes us want to be better people.</p>
+      </div>
+
+      <div class="reason-card" data-aos="zoom-in" data-aos-delay="560">
+        <div class="reason-number">08</div>
+        <div class="reason-icon">❤️</div>
+        <h3>Your Endless Love</h3>
+        <p>You love without limits, without conditions, without end. We are the luckiest people alive to be loved by you.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       VIDEO SECTION (OPTIONAL)
+  ═══════════════════════════════════════ -->
+  <section id="video" class="section section-alt">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">A Tribute</span>
+      <h2 class="section-title">A Special Message for You</h2>
+    </div>
+
+    <div class="video-container" data-aos="zoom-in" data-aos-delay="100">
+      <!-- 🌸 CUSTOMIZE: Replace with your YouTube video URL or local video -->
+      <!-- Option A: YouTube embed -->
+      <!--
+      <iframe
+        src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+        title="Mother's Day Tribute"
+        frameborder="0"
+        allowfullscreen>
+      </iframe>
+      -->
+
+      <!-- Option B: Local video file -->
+      <!--
+      <video controls poster="assets/images/video-thumb.jpg">
+        <source src="assets/videos/tribute.mp4" type="video/mp4">
+      </video>
+      -->
+
+      <!-- Placeholder (remove when you add a real video) -->
+      <div class="video-placeholder">
+        <div class="video-play-icon">▶</div>
+        <p>🌸 Add your family video here</p>
+        <small>Replace this placeholder with a YouTube embed or local video file.<br>See the comments in index.html for instructions.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       MUSIC SECTION
+  ═══════════════════════════════════════ -->
+  <section id="music" class="section">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Our Song for You</span>
+      <h2 class="section-title">A Melody From Our Hearts</h2>
+    </div>
+
+    <div class="music-player" data-aos="zoom-in" data-aos-delay="100">
+      <div class="music-disc" id="music-disc">
+        <div class="disc-inner">🎵</div>
+      </div>
+
+      <div class="music-info">
+        <!-- 🌸 CUSTOMIZE: Replace song title and artist -->
+        <h3 class="music-title" id="music-title">A Song for Mom</h3>
+        <p class="music-artist" id="music-artist">Dedicated with all our love ❤️</p>
+        <p class="music-dedication">
+          <!-- 🌸 CUSTOMIZE: Replace dedication message -->
+          Every note in this song reminds us of you — gentle, strong, and beautiful.
+        </p>
+      </div>
+
+      <div class="music-controls">
+        <div class="music-progress-bar">
+          <div class="music-progress-fill" id="music-progress-fill"></div>
+        </div>
+        <div class="music-time">
+          <span id="music-current">0:00</span>
+          <span id="music-duration">0:00</span>
+        </div>
+        <div class="music-buttons">
+          <button class="music-btn" id="prev-track" aria-label="Previous track">⏮</button>
+          <button class="music-btn music-play" id="play-btn" aria-label="Play/Pause">
+            <span id="play-icon">▶</span>
+          </button>
+          <button class="music-btn" id="next-track" aria-label="Next track">⏭</button>
+        </div>
+      </div>
+
+      <!-- 🌸 CUSTOMIZE: Replace src with your actual music file path -->
+      <!-- <audio id="audio-player" src="assets/music/song.mp3" preload="auto"></audio> -->
+      <audio id="audio-player" preload="auto"></audio>
+
+      <p class="music-note">
+        🌸 Add your music file to <code>assets/music/</code> and update the audio src in index.html
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       COUNTDOWN / CELEBRATION TIMER
+  ═══════════════════════════════════════ -->
+  <section id="countdown" class="section section-alt">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Celebrating You</span>
+      <h2 class="section-title" id="counter-title">Every Single Day of Your Love</h2>
+    </div>
+
+    <div class="counter-grid" data-aos="fade-up" data-aos-delay="100">
+      <div class="counter-card">
+        <div class="counter-value" id="cnt-years">0</div>
+        <div class="counter-label">Years of Love</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-value" id="cnt-days">0</div>
+        <div class="counter-label">Days of Blessing</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-value" id="cnt-hugs">∞</div>
+        <div class="counter-label">Hugs & Kisses</div>
+      </div>
+      <div class="counter-card">
+        <div class="counter-value" id="cnt-love">∞</div>
+        <div class="counter-label">Reasons to Love You</div>
+      </div>
+    </div>
+
+    <!-- 🌸 CUSTOMIZE: Set data-birth-year to your mother's birth year -->
+    <div id="birth-year-data" data-birth-year="1960" style="display:none;"></div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FINAL SURPRISE / FINALE SECTION
+  ═══════════════════════════════════════ -->
+  <section id="finale" class="section">
+    <canvas id="confetti-canvas"></canvas>
+    <div class="finale-content" data-aos="zoom-in">
+      <div class="finale-hearts">
+        <span>❤️</span><span>🧡</span><span>💛</span><span>💚</span><span>💙</span><span>💜</span>
+      </div>
+      <h2 class="finale-title">We Love You More Than<br/>Words Can Ever Say</h2>
+      <p class="finale-subtitle">
+        Today, tomorrow, and every single day of our lives —<br/>
+        you are our greatest treasure, our brightest star, our home.
+      </p>
+
+      <!-- 🌸 CUSTOMIZE: Replace with family signatures -->
+      <div class="finale-signatures" data-aos="fade-up" data-aos-delay="300">
+        <div class="sig-label">With all our hearts,</div>
+        <div class="sig-names">
+          <span class="sig-name">[Name 1]</span>
+          <span class="sig-name">[Name 2]</span>
+          <span class="sig-name">[Name 3]</span>
+          <span class="sig-name">[& Everyone Who Loves You]</span>
+        </div>
+      </div>
+
+      <button class="btn-confetti" id="confetti-btn">
+        🎊 Celebrate!
+      </button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer id="footer">
+    <div class="footer-hearts">
+      <span>❤️</span><span>🌸</span><span>❤️</span>
+    </div>
+    <p class="footer-message">
+      <!-- 🌸 CUSTOMIZE: Replace with your family name -->
+      Made with endless love by <strong>[Your Family Name]</strong> Family
+    </p>
+    <p class="footer-sub">Happy Mother's Day · 2025</p>
+    <div class="footer-divider"></div>
+    <p class="footer-tiny">You deserve all the love in the world and more ❤️</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- ═══════════════════════════════════════
+       SCRIPTS
+  ═══════════════════════════════════════ -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
