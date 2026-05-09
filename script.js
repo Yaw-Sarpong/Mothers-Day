@@ -229,7 +229,7 @@ function initCarousel() {
   nextBtn.addEventListener('click', () => { goTo(current + 1); resetAuto(); });
 
   function autoAdvance() {
-    autoTimer = setInterval(() => goTo(current + 1), 5000);
+    autoTimer = setInterval(() => goTo(current + 1), 15000);
   }
 
   function resetAuto() {
