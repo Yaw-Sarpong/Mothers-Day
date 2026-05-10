@@ -294,9 +294,9 @@ function initMusicPlayer() {
   // 🌸 CUSTOMIZE: Add your songs here
   const playlist = [
     {
-      title: 'Your Special Song',
-      artist: 'Dedicated with love ❤️',
-      src: 'assets/music/song.mp3', // 🌸 Replace with your music file path
+      title: 'A Song for Mom',
+      artist: 'Dedicated with all our love ❤️',
+      src: 'assets/MP4 to MP3 Converter - FreeConvert.com.mp3', // 🌸 Replace with your music file path
     },
     // Add more songs:
     // { title: 'Second Song', artist: 'Artist Name', src: 'assets/music/song2.mp3' },
@@ -382,6 +382,10 @@ function initMusicPlayer() {
   }
 
   loadTrack(trackIndex);
+  // Auto-play on load
+  audio.play().catch(() => {
+    // Autoplay blocked by browser — user can click play button
+  });
 }
 
 function formatTime(secs) {
@@ -390,6 +394,23 @@ function formatTime(secs) {
   const s = Math.floor(secs % 60).toString().padStart(2, '0');
   return `${m}:${s}`;
 }
+document.addEventListener("DOMContentLoaded", function () {
+    const audio = document.getElementById("audio-player");
+
+    // Try to play automatically when the page loads
+    audio.play().catch(() => {
+        console.log("Autoplay was blocked by the browser.");
+
+        // Play after the user's first interaction if autoplay is blocked
+        document.addEventListener(
+            "click",
+            function () {
+                audio.play();
+            },
+            { once: true }
+        );
+    });
+});
 
 /* ──────────────────────────────────────
    12. CELEBRATION COUNTER
